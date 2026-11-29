@@ -1,21 +1,20 @@
 #include "engine.h"
 
 Engine::Engine() {
-    horsepower = 0;
-    displacement = 0.0;
+    setHorsepower(0);
+    setDisplacement(0.0);
 }
+
 Engine::Engine(int hp, double disp)
 {
-    horsepower = hp;
-    displacement = disp;
+    setHorsepower(hp);
+    setDisplacement(disp);
 }
+
 void Engine::setHorsepower(int hp)
 {
     horsepower = hp;
 }
-
-
-
 
 void Engine::setDisplacement(double disp)
 {

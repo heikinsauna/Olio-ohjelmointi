@@ -1,13 +1,13 @@
 #include "wheel.h"
 
 Wheel::Wheel() {
-    size = 0;
-    type = "";
+    setSize(0);
+    setType("");
 }
 Wheel::Wheel(int s, std::string t)
 {
-    size = s;
-    type = t;
+    setSize(s);
+    setType(t);
 }
 
 void Wheel::setSize(int s)
