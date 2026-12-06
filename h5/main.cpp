@@ -1,6 +1,7 @@
 #include <iostream>
 #include "classa1.h"
 #include "classb.h"
+#include "classa2.h"
 using namespace std;
 
 int main()
@@ -27,5 +28,14 @@ int main()
 
     cout<<"objB: "<<objB.getInfo()<<endl;
     cout<<"objA1: "<<objA1.getBinfo()<<endl;
+
+    //vaihe 3 - Referenssi argumenttina
+
+    ClassB &refB=objB;
+    ClassA2 objA2(refB);
+    objA2.setBinfo("Olion Agr asettama info");
+    cout<<"objB: "<<objB.getInfo()<<endl;
+    cout<<"objA2 "<<objA2.getBinfo()<<endl;
+    cout<<endl;
     return 0;
 }
