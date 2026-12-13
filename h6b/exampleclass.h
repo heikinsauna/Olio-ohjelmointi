@@ -1,6 +1,7 @@
 #ifndef EXAMPLECLASS_H
 #define EXAMPLECLASS_H
 
+#include <QDebug>
 #include <QObject>
 #include <QThread>
 #include <QCoreApplication>
@@ -12,7 +13,7 @@ public:
     void startToWait();
 
 signals:
-    void readyToStart();
+    void readyToSay();
 public slots:
     void sayHelloSlot();
 };
