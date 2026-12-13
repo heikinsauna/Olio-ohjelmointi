@@ -8,7 +8,11 @@ string Kaupunki::getName() const
 {
     return name;
 }
-double Kaupunki::getDistance() const
+double Kaupunki::getPlaneDistance() const
 {
     return flightDistance;
+}
+double Kaupunki::getTrainDistance() const
+{
+    return trainDistance;
 }

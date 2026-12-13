@@ -13,7 +13,8 @@ private:
 public:
     Kaupunki(string, double,double);
     string getName() const;
-    double getDistance() const;
+    double getPlaneDistance() const;
+    double getTrainDistance() const;
 };
 
 #endif // KAUPUNKI_H
