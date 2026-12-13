@@ -1,10 +1,19 @@
 #ifndef KAUPUNKI_H
 #define KAUPUNKI_H
 
+#include <string>
+using namespace std;
+
 class Kaupunki
 {
+private:
+    string name;
+    double flightDistance;
+    double trainDistance;
 public:
-    Kaupunki();
+    Kaupunki(string, double,double);
+    string getName() const;
+    double getDistance() const;
 };
 
 #endif // KAUPUNKI_H
