@@ -1,5 +1,5 @@
 # Olio-ohjelmoinnin lisätehtävä
-##Luokkakaavio
+## Luokkakaavio
 ```mermaid
 classDiagram 
 
