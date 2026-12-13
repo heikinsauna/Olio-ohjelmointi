@@ -20,5 +20,8 @@ public:
 private:
     Ui::MainWindow *ui;
     int counter = 0;
+public slots:
+    void btnCountClicked();
+    void btnResetClicked();
 };
 #endif // MAINWINDOW_H
